@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tools Affiliate &amp; Konten Gratis — Kalkulator Komisi Shopee, Generator Caption &amp; Hook Video</title>
+<meta name="description" content="Tools gratis untuk affiliate dan kreator konten: kalkulator komisi Shopee Affiliate, generator caption promosi + hashtag, dan generator hook video pendek. Tanpa daftar, langsung pakai dari HP.">
+<meta name="keywords" content="kalkulator komisi shopee affiliate, generator caption promosi, hashtag shopee, hook video pendek, tools affiliate gratis, caption jualan">
+<meta name="author" content="Menit Fakta">
+<meta property="og:title" content="Tools Affiliate & Konten Gratis">
+<meta property="og:description" content="Hitung estimasi komisi Shopee Affiliate, buat caption promosi + hashtag, dan cari hook video pendek dalam hitungan detik.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tools Affiliate & Konten Gratis">
+<meta name="twitter:description" content="Kalkulator komisi Shopee Affiliate, generator caption promosi, dan generator hook video pendek. Gratis, tanpa daftar.">
+<style>
+  :root{
+    --bg:#fff7ed; --card:#ffffff; --ink:#1f2937; --muted:#6b7280;
+    --accent:#ee4d2d; --accent-dark:#d63f21; --accent-soft:#ffe9e2;
+    --ok:#047857; --line:#f3d9cf; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header{background:linear-gradient(135deg,#ee4d2d,#f97316);color:#fff;padding:34px 18px 26px;text-align:center}
+  header h1{margin:0 0 8px;font-size:clamp(1.5rem,5vw,2.3rem);line-height:1.2}
+  header p{margin:0 auto;max-width:620px;opacity:.95}
+  nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:14px 12px 4px}
+  nav a{background:#fff;border:1px solid var(--line);color:var(--accent-dark);text-decoration:none;font-weight:600;padding:8px 14px;border-radius:999px;font-size:.92rem}
+  nav a:hover{background:var(--accent-soft)}
+  main{max-width:820px;margin:0 auto;padding:14px 14px 40px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;margin-top:18px;box-shadow:0 2px 10px rgba(238,77,45,.06)}
+  section h2{margin:0 0 6px;font-size:1.28rem}
+  section .desc{margin:0 0 16px;color:var(--muted)}
+  label{display:block;font-weight:600;margin:14px 0 6px;font-size:.95rem}
+  input,select,textarea{width:100%;padding:12px;border:1px solid #e5e7eb;border-radius:10px;font:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+  .grid{display:grid;grid-template-columns:1fr;gap:0 14px}
+  @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+  button.primary{margin-top:18px;width:100%;background:var(--accent);color:#fff;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:700;cursor:pointer}
+  button.primary:hover{background:var(--accent-dark)}
+  .result{margin-top:16px;background:var(--accent-soft);border-radius:12px;padding:16px;display:none}
+  .result.show{display:block}
+  .result .big{font-size:1.55rem;font-weight:800;color:var(--accent-dark)}
+  .result table{width:100%;border-collapse:collapse;margin-top:8px}
+  .result td{padding:5px 0;border-bottom:1px dashed #f0c4b5}
+  .result td:last-child{text-align:right;font-weight:600}
+  .note{font-size:.85rem;color:var(--muted);margin-top:10px}
+  .output{margin-top:16px;display:none}
+  .output.show{display:block}
+  .output textarea{min-height:150px;resize:vertical;background:#fffdfb}
+  .copyrow{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+  button.copy{background:#111827;color:#fff;border:0;border-radius:10px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}
+  button.ghost{background:#fff;color:var(--accent-dark);border:1px solid var(--accent);border-radius:10px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}
+  ul.hooks{list-style:none;margin:14px 0 0;padding:0;display:none}
+  ul.hooks.show{display:block}
+  ul.hooks li{background:#fffdfb;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+  ul.hooks li span{flex:1}
+  ul.hooks li button{flex:none;background:var(--accent-soft);color:var(--accent-dark);border:0;border-radius:8px;padding:7px 12px;font:inherit;font-weight:600;cursor:pointer}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:#111827;color:#fff;padding:11px 20px;border-radius:999px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:10}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  footer{text-align:center;color:var(--muted);padding:26px 16px 40px;font-size:.92rem}
+  footer a{color:var(--accent-dark);font-weight:600;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<header>
+  <h1>🛠️ Tools Affiliate &amp; Konten</h1>
+  <p>Hitung estimasi komisi Shopee Affiliate, buat caption promosi + hashtag, dan cari hook video pendek — gratis, tanpa daftar, langsung dari HP.</p>
+</header>
+<nav>
+  <a href="#kalkulator">💰 Kalkulator Komisi</a>
+  <a href="#caption">✍️ Generator Caption</a>
+  <a href="#hook">🎬 Generator Hook</a>
+</nav>
+<main>
+
+  <!-- 1. KALKULATOR KOMISI -->
+  <section id="kalkulator">
+    <h2>💰 Kalkulator Komisi Shopee Affiliate</h2>
+    <p class="desc">Masukkan harga produk, persen komisi (komisi dasar + Komisi XTRA bila ada), dan perkiraan penjualan untuk melihat estimasi penghasilanmu.</p>
+    <div class="grid">
+      <div>
+        <label for="harga">Harga produk (Rp)</label>
+        <input id="harga" type="number" inputmode="numeric" min="0" placeholder="Contoh: 95000">
+      </div>
+      <div>
+        <label for="persen">Total komisi (%)</label>
+        <input id="persen" type="number" inputmode="decimal" min="0" step="0.1" placeholder="Contoh: 12">
+      </div>
+      <div>
+        <label for="terjualHari">Estimasi terjual per hari</label>
+        <input id="terjualHari" type="number" inputmode="numeric" min="0" placeholder="Contoh: 3">
+      </div>
+      <div>
+        <label for="klikHari">Estimasi klik per hari (opsional)</label>
+        <input id="klikHari" type="number" inputmode="numeric" min="0" placeholder="Contoh: 100">
+      </div>
+    </div>
+    <button class="primary" id="hitungBtn" type="button">Hitung Estimasi Komisi</button>
+    <div class="result" id="hasilKomisi" aria-live="polite"></div>
+    <p class="note">Ini hanya estimasi kasar untuk perencanaan. Komisi sebenarnya mengikuti ketentuan Shopee Affiliate, kategori produk, Komisi XTRA penjual, dan pesanan yang valid/selesai. Penghasilan tidak dijamin — hasil tiap orang berbeda tergantung trafik dan konsistensi konten.</p>
+  </section>
+
+  <!-- 2. GENERATOR CAPTION -->
+  <section id="caption">
+    <h2>✍️ Generator Caption Promosi + Hashtag</h2>
+    <p class="desc">Isi nama produk, manfaat utamanya, dan harga — caption siap tempel langsung dibuatkan, lengkap dengan label affiliate dan hashtag relevan.</p>
+    <label for="capProduk">Nama produk</label>
+    <input id="capProduk" type="text" placeholder="Contoh: Mukena 2in1 Katun Foil Renda Mewah">
+    <div class="grid">
+      <div>
+        <label for="capManfaat">Manfaat utama</label>
+        <input id="capManfaat" type="text" placeholder="Contoh: adem, praktis, ada tasnya">
+      </div>
+      <div>
+        <label for="capHarga">Harga (Rp, opsional)</label>
+        <input id="capHarga" type="number" inputmode="numeric" min="0" placeholder="Contoh: 95000">
+      </div>
+    </div>
+    <label for="capGaya">Gaya caption</label>
+    <select id="capGaya">
+      <option value="santai">Santai / racun belanja</option>
+      <option value="elegan">Elegan / premium</option>
+      <option value="hemat">Hemat / stok rumah tangga</option>
+      <option value="penasaran">Penasaran / hook tanya</option>
+    </select>
+    <button class="primary" id="captionBtn" type="button">Buat Caption</button>
+    <div class="output" id="captionOutput">
+      <label for="captionText">Caption siap tempel</label>
+      <textarea id="captionText" readonly></textarea>
+      <div class="copyrow">
+        <button class="copy" id="copyCaptionBtn" type="button">📋 Salin Caption</button>
+        <button class="ghost" id="captionLagiBtn" type="button">🔀 Variasi Lain</button>
+      </div>
+    </div>
+    <p class="note">Sesuaikan lagi dengan produk aslinya dan jangan membuat klaim berlebihan. Caption sudah menyertakan label affiliate/iklan — pertahankan label itu saat posting.</p>
+  </section>
+
+  <!-- 3. GENERATOR HOOK -->
+  <section id="hook">
+    <h2>🎬 Generator Hook Video Pendek</h2>
+    <p class="desc">Hook 2 detik pertama menentukan penonton lanjut atau skip. Masukkan topik/produkmu, dapatkan beberapa pilihan hook siap pakai untuk Reels, TikTok, Shorts, atau Shopee Video.</p>
+    <label for="hookTopik">Topik / produk video</label>
+    <input id="hookTopik" type="text" placeholder="Contoh: jas hujan setelan anti rembes">
+    <label for="hookJenis">Jenis konten</label>
+    <select id="hookJenis">
+      <option value="affiliate">Affiliate / jualan produk</option>
+      <option value="fakta">Fakta unik / cerita</option>
+      <option value="tips">Tips / tutorial</option>
+    </select>
+    <button class="primary" id="hookBtn" type="button">Buat Hook</button>
+    <ul class="hooks" id="hookList"></ul>
+    <div class="copyrow" id="hookActions" style="display:none">
+      <button class="ghost" id="hookLagiBtn" type="button">🔀 Hook Lainnya</button>
+    </div>
+    <p class="note">Ucapkan/tampilkan hook di 2 detik pertama dengan teks besar di layar. Hook yang jujur dan sesuai isi video membuat penonton betah — jangan clickbait yang tidak ditepati.</p>
+  </section>
+
+</main>
+<footer>
+  <p>Dibuat oleh <a href="https://www.instagram.com/menit.fakta" target="_blank" rel="noopener">Instagram @menit.fakta</a> ·
+  <a href="https://www.youtube.com/@nursania-k4f" target="_blank" rel="noopener">YouTube @nursania-k4f</a></p>
+  <p>Tools ini gratis dan berjalan sepenuhnya di browser kamu — tidak ada data yang dikirim ke mana pun.</p>
+</footer>
+<div class="toast" id="toast">Tersalin!</div>
+
+<script>
+"use strict";
+var rupiah = function(n){
+  return "Rp" + Math.round(n).toLocaleString("id-ID");
+};
+var acak = function(arr){ return arr[Math.floor(Math.random()*arr.length)]; };
+var toastEl = document.getElementById("toast");
+var toastTimer = null;
+function toast(msg){
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 1800);
+}
+function salin(teks){
+  function selesai(){ toast("Tersalin!"); }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(teks).then(selesai, function(){ salinManual(teks); });
+  } else { salinManual(teks); }
+  function salinManual(t){
+    var ta = document.createElement("textarea");
+    ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); selesai(); }
+    catch(e){ toast("Gagal menyalin, salin manual ya"); }
+    document.body.removeChild(ta);
+  }
+}
+
+/* ---------- 1. Kalkulator Komisi ---------- */
+document.getElementById("hitungBtn").addEventListener("click", function(){
+  var harga = parseFloat(document.getElementById("harga").value) || 0;
+  var persen = parseFloat(document.getElementById("persen").value) || 0;
+  var terjual = parseFloat(document.getElementById("terjualHari").value) || 0;
+  var klik = parseFloat(document.getElementById("klikHari").value) || 0;
+  var box = document.getElementById("hasilKomisi");
+  if (harga <= 0 || persen <= 0){
+    box.innerHTML = "Isi dulu harga produk dan persen komisinya ya.";
+    box.classList.add("show");
+    return;
+  }
+  var perProduk = harga * persen / 100;
+  var perHari = perProduk * terjual;
+  var perMinggu = perHari * 7;
+  var perBulan = perHari * 30;
+  var targetSatuJuta = perProduk > 0 ? Math.ceil(1000000 / perProduk) : 0;
+  var html = "";
+  html += "<div>Komisi per produk terjual</div>";
+  html += "<div class='big'>" + rupiah(perProduk) + "</div>";
+  html += "<table>";
+  html += "<tr><td>Estimasi per hari (" + terjual + " terjual)</td><td>" + rupiah(perHari) + "</td></tr>";
+  html += "<tr><td>Estimasi per minggu</td><td>" + rupiah(perMinggu) + "</td></tr>";
+  html += "<tr><td>Estimasi per bulan (30 hari)</td><td>" + rupiah(perBulan) + "</td></tr>";
+  if (klik > 0 && terjual > 0){
+    var konversi = (terjual / klik * 100).toFixed(1).replace(".", ",");
+    html += "<tr><td>Konversi klik → beli</td><td>" + konversi + "%</td></tr>";
+  }
+  html += "<tr><td>Penjualan untuk tembus Rp1.000.000</td><td>" + targetSatuJuta.toLocaleString("id-ID") + " produk</td></tr>";
+  html += "</table>";
+  html += "<p class='note'>Angka ini estimasi perencanaan, bukan janji penghasilan. Komisi nyata tergantung pesanan valid dan ketentuan Shopee Affiliate.</p>";
+  box.innerHTML = html;
+  box.classList.add("show");
+});
+
+/* ---------- 2. Generator Caption ---------- */
+var hashtagUmum = ["#racunshopee", "#shopeeaffiliate", "#rekomendasiproduk", "#belanjaonline"];
+function hashtagDariProduk(nama){
+  var kata = nama.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/)
+    .filter(function(k){ return k.length >= 3; });
+  var unik = [];
+  kata.forEach(function(k){ if (unik.indexOf(k) === -1) unik.push(k); });
+  var tags = unik.slice(0, 3).map(function(k){ return "#" + k; });
+  hashtagUmum.forEach(function(t){ if (tags.length < 6) tags.push(t); });
+  return tags.join(" ");
+}
+function buatCaption(){
+  var produk = document.getElementById("capProduk").value.trim();
+  var manfaat = document.getElementById("capManfaat").value.trim();
+  var harga = parseFloat(document.getElementById("capHarga").value) || 0;
+  var gaya = document.getElementById("capGaya").value;
+  if (!produk){ toast("Isi nama produk dulu ya"); return; }
+  var hargaTeks = harga > 0 ? rupiah(harga) : "";
+  var manfaatTeks = manfaat ? manfaat : "kualitasnya oke buat dipakai sehari-hari";
+  var pembuka = {
+    santai: [
+      "Stop scroll dulu! 😍 " + produk + " ini lagi banyak yang cari.",
+      "Racun belanja hari ini: " + produk + " ✨",
+      "Yang kemarin nanya-nanya, ini dia " + produk + "!"
+    ],
+    elegan: [
+      "Tampil anggun tanpa ribet ✨ " + produk + " hadir dengan detail yang mewah.",
+      "Pilihan elegan untukmu: " + produk + " 🤍",
+      "Detail kecil, kesan besar. " + produk + " ini buktinya."
+    ],
+    hemat: [
+      "Stok hemat buat di rumah! 🧺 " + produk + " wajib masuk keranjang.",
+      "Beli sekali, awet dipakai. " + produk + " ini jawabannya.",
+      "Tim hemat merapat! " + produk + " lagi worth it banget."
+    ],
+    penasaran: [
+      "Kenapa " + produk + " ini sampai viral? 🤔",
+      "Sudah coba " + produk + "? Yang sudah, pasti paham.",
+      "Apa sih istimewanya " + produk + " ini?"
+    ]
+  };
+  var tengah = [
+    "Manfaatnya: " + manfaatTeks + ".",
+    "Yang bikin suka: " + manfaatTeks + ".",
+    "Kelebihannya " + manfaatTeks + " — praktis banget."
+  ];
+  var ajakan = [
+    "Cek keranjang kuning / link di bio sebelum kehabisan!",
+    "Klik link-nya dan cek sendiri detailnya ya!",
+    "Langsung cek di keranjang, stok bisa berubah sewaktu-waktu."
+  ];
+  var tanya = [
+    "Kamu tim beli sekarang atau nunggu promo? 👇",
+    "Menurutmu worth it nggak? Tulis di komentar ya!",
+    "Sudah punya yang seperti ini belum?"
+  ];
+  var baris = [acak(pembuka[gaya]), acak(tengah)];
+  if (hargaTeks) baris.push("Harga tampilnya " + hargaTeks + " (cek lagi di halaman produk, harga bisa berubah).");
+  baris.push(acak(ajakan));
+  baris.push(acak(tanya));
+  baris.push("Konten affiliate/iklan.");
+  baris.push(hashtagDariProduk(produk));
+  document.getElementById("captionText").value = baris.join("\n");
+  document.getElementById("captionOutput").classList.add("show");
+}
+document.getElementById("captionBtn").addEventListener("click", buatCaption);
+document.getElementById("captionLagiBtn").addEventListener("click", buatCaption);
+document.getElementById("copyCaptionBtn").addEventListener("click", function(){
+  salin(document.getElementById("captionText").value);
+});
+
+/* ---------- 3. Generator Hook ---------- */
+var polaHook = {
+  affiliate: [
+    "Stop! Jangan beli {t} sebelum lihat ini",
+    "Kenapa {t} ini laris banget? Ini alasannya",
+    "Baru tahu ternyata {t} sepraktis ini",
+    "Yang sering kecewa sama {t}, wajib nonton",
+    "3 detik lagi kamu bakal pengen {t} ini",
+    "Harganya segini, tapi {t} ini nggak murahan",
+    "Awalnya ragu, ternyata {t} ini beneran kepakai",
+    "Musimnya lagi pas banget buat {t} ini",
+    "Jangan sampai kehabisan {t} yang ini",
+    "Ini {t} yang kemarin banyak ditanyain"
+  ],
+  fakta: [
+    "Fakta aneh: {t} ternyata nggak seperti yang kamu kira",
+    "99% orang nggak tahu soal {t} ini",
+    "Kedengarannya mustahil, tapi {t} ini nyata",
+    "Tunggu sampai akhir, {t} ini plot twist-nya gila",
+    "Kamu pasti baru dengar fakta {t} ini",
+    "Satu menit, satu fakta {t} yang bikin melongo",
+    "Yang ini soal {t}… dan jawabannya di luar dugaan",
+    "Jangan skip, bagian {t} ini yang paling aneh"
+  ],
+  tips: [
+    "Cara gampang {t} tanpa ribet",
+    "Kesalahan yang sering terjadi saat {t}",
+    "Trik {t} yang jarang orang tahu",
+    "Baru mulai {t}? Mulai dari sini dulu",
+    "3 langkah {t} yang langsung kepakai",
+    "Berhenti {t} dengan cara lama, coba ini",
+    "Rahasia {t} biar hasilnya maksimal",
+    "Yang pemula wajib tahu sebelum {t}"
+  ]
+};
+function buatHook(){
+  var topik = document.getElementById("hookTopik").value.trim();
+  var jenis = document.getElementById("hookJenis").value;
+  if (!topik){ toast("Isi topik/produk dulu ya"); return; }
+  var pola = polaHook[jenis].slice();
+  // acak urutan
+  for (var i = pola.length - 1; i > 0; i--){
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = pola[i]; pola[i] = pola[j]; pola[j] = tmp;
+  }
+  var pilihan = pola.slice(0, 5);
+  var list = document.getElementById("hookList");
+  list.innerHTML = "";
+  pilihan.forEach(function(p){
+    var teks = p.replace("{t}", topik);
+    var li = document.createElement("li");
+    var span = document.createElement("span");
+    span.textContent = teks;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = "Salin";
+    btn.addEventListener("click", function(){ salin(teks); });
+    li.appendChild(span);
+    li.appendChild(btn);
+    list.appendChild(li);
+  });
+  list.classList.add("show");
+  document.getElementById("hookActions").style.display = "flex";
+}
+document.getElementById("hookBtn").addEventListener("click", buatHook);
+document.getElementById("hookLagiBtn").addEventListener("click", buatHook);
+</script>
+</body>
+</html>
